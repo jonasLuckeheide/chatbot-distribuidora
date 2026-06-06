@@ -29,6 +29,9 @@ class Pedido(Base):
     creado_en: Mapped[datetime] = mapped_column(
         DateTime, server_default=func.now()
     )
+    motivo_cancelacion: Mapped[str | None] = mapped_column(
+        String(300), default=None
+    )
     actualizado_en: Mapped[datetime] = mapped_column(
         DateTime, server_default=func.now(), onupdate=func.now()
     )

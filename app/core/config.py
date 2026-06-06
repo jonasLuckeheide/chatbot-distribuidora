@@ -17,9 +17,10 @@ class Settings(BaseSettings):
     VENDEDOR_WHATSAPP: str = ""
 
     # ─── Seguridad ───
-    SECRET_KEY: str = ""
+    SECRET_KEY: str = "dev-secret-key-cambiar-en-produccion-generar-con-openssl"
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 480  # 8 horas
+    DEFAULT_ADMIN_PASSWORD: str = "admin123"
 
     # ─── Base de datos ───
     DATABASE_URL: str = "sqlite+aiosqlite:///./chatbot.db"
